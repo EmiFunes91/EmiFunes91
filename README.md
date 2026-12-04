@@ -1,7 +1,7 @@
 <!-- Emilio Funes — GitHub profile -->
 
 <div align="center">
-  <img src="./assets/header-strip.jpg" alt="GridInsight" width="720" />
+  <img src="./assets/header-strip-v2.jpg" alt="GridInsight" width="820" />
 </div>
 
 <h1 align="center">Emilio Funes</h1>
