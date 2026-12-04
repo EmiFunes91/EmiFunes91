@@ -1,221 +1,210 @@
+<!-- Emilio Funes — GitHub profile (EmiFunes91/EmiFunes91) -->
+
+<div align="center">
+  <img src="./assets/gridinsight-banner.jpg" alt="GridInsight — Enterprise Energy Analytics" width="960" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://www.gridinsight.app">
+    <img src="https://www.gridinsight.app/gridinsight-square-primary.svg" alt="GridInsight" width="64" height="64" />
+  </a>
+</div>
+
 <h1 align="center">Emilio Funes</h1>
 
 <p align="center">
-  <strong>Backend Engineer | SaaS Builder | API & Data Systems Specialist</strong>
+  <b>Founder · Backend & Platform Engineer</b><br />
+  Production systems across APIs · data · cloud infrastructure · SaaS
 </p>
 
 <p align="center">
-  🇦🇷 Remote from Argentina
+  <a href="https://www.gridinsight.app"><img src="https://img.shields.io/badge/Product-GridInsight-0066FF?style=for-the-badge&labelColor=0b1220" alt="GridInsight" /></a>
+  <a href="https://www.linkedin.com/in/emilio-funes-8b140b21a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Remote-Argentina-0066FF?style=for-the-badge&labelColor=0b1220" alt="Remote" />
 </p>
 
-<p align="center">
-  <em>Building scalable, secure, and production-ready systems</em>
-</p>
+---
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## Profile
+
+I design, build, and operate **end-to-end production platforms** — from API design and multi-tenant SaaS to data/ML pipelines, billing, security, and cloud infrastructure.
+
+Current product: **[GridInsight](https://www.gridinsight.app)** — enterprise energy analytics & operational forecasting, where I own the stack from application code through GCP, Terraform, CI/CD, and observability.
+
+<br />
+
+### What I own end-to-end
+
+| Domain | Scope |
+|:---|:---|
+| **Backend** | REST APIs, services, workers, webhooks |
+| **SaaS** | Multi-tenancy, RBAC, subscriptions, i18n |
+| **Data / ML** | PostgreSQL, Redis, forecasting pipelines |
+| **AI** | LLM features over real operational data |
+| **Cloud** | GCP, AWS, Docker, Terraform, Cloud Run |
+| **Delivery** | GitHub Actions, CI/CD, migrations |
+| **Ops** | Prometheus, Grafana, OpenTelemetry |
+
+</td>
+<td width="42%" valign="top">
+
+## Current product
+
+<div align="center">
+  <img src="https://www.gridinsight.app/gridinsight-square-primary.svg" width="48" alt="GridInsight" />
+  <br /><br />
+  <b>GridInsight</b><br />
+  <a href="https://www.gridinsight.app">gridinsight.app</a>
+  <br /><br />
+</div>
+
+Founder & Lead Engineer
+
+Enterprise SaaS for energy operators:
+
+- Real-time demand / generation / balance
+- Operational forecasting + live accuracy
+- AI-assisted operational queries
+- Multi-tenant isolation · JWT · RBAC
+- Stripe subscriptions · EN / ES / FR
+- GCP · Terraform · observability stack
+
+</td>
+</tr>
+</table>
+
+---
+
+## Platform architecture
+
+```mermaid
+flowchart TB
+  subgraph Product["Product surface"]
+    UI["Next.js · TypeScript · React"]
+  end
+
+  subgraph Application["Application layer"]
+    API["FastAPI · Node · Spring · Laravel"]
+    SEC["JWT · RBAC · Tenancy · Secrets"]
+    BILL["Stripe · Webhooks · Plans"]
+  end
+
+  subgraph Intelligence["Data & intelligence"]
+    DB[("PostgreSQL · MySQL")]
+    CACHE[("Redis")]
+    ML["Forecasting · ML serving"]
+    AI["Gemini / Vertex AI"]
+  end
+
+  subgraph Infrastructure["Infrastructure & operations"]
+    CLOUD["GCP · AWS · Cloud Run"]
+    IAC["Docker · Terraform · Linux"]
+    CICD["GitHub Actions · CI/CD"]
+    OBS["Prometheus · Grafana · OTel"]
+  end
+
+  UI --> API
+  API --> SEC
+  API --> BILL
+  API --> DB
+  API --> CACHE
+  API --> ML
+  API --> AI
+  API --> CLOUD
+  CLOUD --> IAC
+  CICD --> CLOUD
+  CLOUD --> OBS
+```
+
+---
+
+## Technologies & infrastructure
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,php,fastapi,spring,laravel,nodejs,nextjs,react,postgres,mysql,redis,docker,gcp,aws,terraform,githubactions,linux,grafana,prometheus&perline=11" alt="Technology stack" />
+</div>
+
+<br />
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+**Languages**  
+`Python` · `TypeScript` · `JavaScript` · `Java` · `PHP`
+
+**Backend**  
+`FastAPI` · `Spring Boot` · `Laravel` · `Node.js`
+
+</td>
+<td valign="top" width="33%">
+
+**Product UI**  
+`Next.js` · `React`
+
+**Data**  
+`PostgreSQL` · `MySQL` · `Redis`
+
+**Commercial**  
+`Stripe` · `JWT` · `RBAC` · `Webhooks`
+
+</td>
+<td valign="top" width="33%">
+
+**Cloud & infra**  
+`GCP` · `AWS` · `Docker` · `Terraform` · `Linux`
+
+**Delivery**  
+`GitHub Actions` · `CI/CD` · `Alembic`
+
+**Observability**  
+`Prometheus` · `Grafana` · `OpenTelemetry`
+
+</td>
+</tr>
+</table>
+
+---
+
+## Engineering footprint
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=EmiFunes91&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=0066FF&icon_color=0066FF&text_color=c9d1d9&bg_color=0b1220" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmiFunes91&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=0066FF&text_color=c9d1d9&bg_color=0b1220&hide=html,css,blade" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img width="900" src="https://github-readme-activity-graph.vercel.app/graph?username=EmiFunes91&bg_color=0b1220&color=c9d1d9&line=0066FF&point=0066FF&area=true&area_color=0066FF&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph" />
+</div>
+
+---
+
+## Operating model
+
+<table>
+<tr>
+<td width="25%" align="center"><b>Own the stack</b><br /><sub>App → data → infra → prod</sub></td>
+<td width="25%" align="center"><b>Measure in prod</b><br /><sub>APIs, forecasts, reliability</sub></td>
+<td width="25%" align="center"><b>Secure by default</b><br /><sub>Tenancy · RBAC · secrets</sub></td>
+<td width="25%" align="center"><b>Ship durable systems</b><br /><sub>IaC · CI/CD · observability</sub></td>
+</tr>
+</table>
+
+---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emilio-funes-8b140b21a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <a href="https://www.gridinsight.app">
+    <img src="https://www.gridinsight.app/gridinsight-square-primary.svg" width="28" height="28" alt="" />
   </a>
-  <a href="https://emiliofunes-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
-  </a>
-</p>
-
----
-
-## 👨‍💻 About
-
-I'm a **Backend Engineer** specializing in designing and building **enterprise-grade, production-ready systems**. I focus on creating scalable architectures that solve real business problems while maintaining high standards of security, reliability, and maintainability.
-
-**Core Expertise:**
-- 🏗️ **System Architecture** — Clean, scalable backend designs
-- 🔐 **Security** — Authentication, authorization, and secure API design
-- 💳 **SaaS Platforms** — Subscription systems, billing, and multi-tenancy
-- 📊 **Data Systems** — Analytics pipelines and data-driven integrations
-- 🚀 **Delivery & Infrastructure** — CI/CD, containerization, and cloud deployments
-
-I transform complex technical challenges into **reliable, maintainable solutions** that stand the test of time.
-
----
-
-## 🚀 Current Focus
-
-### **Private Enterprise SaaS Platform** (Founder & Lead Engineer)
-
-Founder and lead engineer of a production-grade SaaS platform designed for **advanced analytics and forecasting** in energy and infrastructure environments.
-
-**Platform Characteristics:**
-- **Architecture:** Multi-tenant SaaS with isolated data per tenant
-- **Security:** Role-based access control (RBAC) & secure authentication flows
-- **Data Processing:** Analytics pipelines and forecasting models
-- **Monetization:** Subscription-based (Starter / Pro / Enterprise tiers)
-- **Internationalization:** Multi-language support (EN / ES / FR)
-- **Infrastructure:** Production deployment with monitoring & alerting
-- **API Design:** RESTful, API-first architecture
-
-*Technical details and demos available upon request for serious collaborations.*
-
----
-
-## 🛠️ Tech Stack
-
-### **Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### **Backend Frameworks**
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-
-### **Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### **DevOps & Cloud**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### **Specializations**
-- 🔑 JWT & Token-based authentication
-- 🛡️ Role-Based Access Control (RBAC)
-- 🔔 Webhook handling & event-driven architectures
-- 💰 Stripe subscriptions & billing systems
-- 📡 RESTful & async API design
-
----
-
-## 💼 Featured Projects
-
-### **Stripe Subscription System** (Private Repository)
-
-Enterprise-grade subscription and billing system integrated into a production SaaS product.
-
-**Implementation Highlights:**
-- Stripe Checkout integration with custom flow
-- Webhook handling (`checkout.session.completed`, `invoice.paid`, `customer.subscription.*`)
-- Automated renewals and plan upgrades/downgrades
-- Subscription lifecycle management
-- Zero manual intervention required
-
-*Full demo and technical documentation available privately upon request.*
-
----
-
-### **Smart Advisor API**
-
-Production-ready **FastAPI + PostgreSQL** backend featuring intelligent Q&A capabilities.
-
-**Key Features:**
-- Intelligent conversation handling
-- Interaction history tracking
-- OpenAPI / Swagger documentation
-- Comprehensive error handling
-- Production deployment with monitoring
-
-🔗 [View Repository](https://github.com/EmiFunes91/smart-advisor-api)
-
----
-
-### **Store API**
-
-Enterprise-style REST API built with **Spring Boot & Laravel**.
-
-**Architecture:**
-- JWT-based authentication
-- Role-Based Access Control (RBAC)
-- Secure CRUD operations
-- Clean architecture with service layer separation
-
-🔗 [View Repository](https://github.com/EmiFunes91/store)
-
----
-
-### **Portfolio Website**
-
-Modern **Next.js** application with enterprise-level optimizations.
-
-**Features:**
-- Internationalization (i18n)
-- Dark / light theme support
-- Responsive design
-- Performance optimization & SEO
-
-🔗 [Live Site](https://emiliofunes-portfolio.vercel.app)
-
----
-
-## 🌟 Open Source Contributions
-
-### **Winter CMS** — Official Documentation Contributor
-
-- ✅ [PR #237](https://github.com/wintercms/docs/pull/237) — Clarified `register()` and `boot()` methods
-- Enhanced plugin lifecycle documentation
-- Added structured examples and common pitfalls
-- Successfully merged into official documentation
-
-🔍 Related Issue: [#228](https://github.com/wintercms/docs/issues/228)
-
----
-
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EmiFunes91&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmiFunes91&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EmiFunes91&theme=tokyo-night&hide_border=true&bg_color=0D1117&title_color=58A6FF&line=58A6FF&point=58A6FF" alt="Contribution Graph" />
-</p>
-
----
-
-## 💼 Available for Hire
-
-**Services:**
-- Backend & API development
-- SaaS architecture consulting
-- Stripe subscriptions & billing systems
-- Secure authentication & authorization flows
-- System design & technical consulting
-
-**Platforms:**
-- 🔵 [Upwork](https://www.upwork.com/freelancers/~01769709a6024bbe87?mp_source=share)
-- 🟣 [Workana](https://www.workana.com/freelancer/b527326eccb3b7a8964531467c6e382a)
-- 🟢 [Fiverr](https://es.fiverr.com/s/EgyNRwD)
-
----
-
-## 🎓 Education
-
-**Universidad Tecnológica Nacional (UTN)**  
-Technical University Degree in Programming  
-*Since 2023*
-
----
-
-## 💬 Testimonial
-
-> *"I have done a few projects with Emilio, and I am always pleased with the results. What I appreciate most is his transparency, attention to detail, and the way he documents his work. I highly recommend his services."*  
-> — ⭐️ **sunshine0109** (Repeat Client, USA)
-
----
-
-<p align="center">
-  <strong>Building systems that scale, stay secure, and deliver real value.</strong>
-</p>
-
-<p align="center">
-  <a href="https://emiliofunes-portfolio.vercel.app">Portfolio</a> • 
-  <a href="https://www.linkedin.com/in/emilio-funes-8b140b21a/">LinkedIn</a>
+  <br /><br />
+  <b>Building production platforms — from API to infrastructure.</b>
+  <br /><br />
+  <a href="https://www.gridinsight.app"><img src="https://img.shields.io/badge/Open_GridInsight-0066FF?style=for-the-badge&labelColor=0b1220" alt="Open GridInsight" /></a>
+  <a href="https://www.linkedin.com/in/emilio-funes-8b140b21a/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1220" alt="LinkedIn" /></a>
 </p>
