@@ -1,7 +1,7 @@
 <!-- Emilio Funes — GitHub profile -->
 
 <div align="center">
-  <img src="./assets/gridinsight-banner.jpg" alt="Emilio Funes — Founder & Platform Engineer" width="960" />
+  <img src="./assets/gridinsight-banner.jpg" alt="GridInsight" width="960" />
 </div>
 
 <h1 align="center">Emilio Funes</h1>
@@ -34,50 +34,68 @@ My current company product is **[GridInsight](https://www.gridinsight.app)** —
 | **Backend & APIs** | Service design, authentication, authorization, webhook-driven systems |
 | **SaaS platforms** | Multi-tenancy, subscriptions, internationalization, product delivery |
 | **Data systems** | Relational databases, caching, analytics and forecasting workloads |
-| **Cloud & infra** | Containers, IaC, CI/CD, cloud runtimes across GCP and AWS |
+| **Cloud & infra** | Containers, IaC, CI/CD across **GCP**, **AWS**, and **Azure** |
 | **Reliability** | Monitoring, alerting, and production operations |
 
 ---
 
 ## Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+<!-- Enterprise palette: navy field + soft brand marks (flat-square = low height) -->
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=58A6FF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0b1220?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-0b1220?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-0b1220?style=flat-square&logo=php&logoColor=A78BFA" alt="PHP" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+**Backend & APIs**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-0b1220?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring_Boot-0b1220?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Laravel-0b1220?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Node.js-0b1220?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+**Frontend**
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-0b1220?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-0b1220?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+**Data**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-0b1220?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-0b1220?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+**Cloud & infrastructure**
+
+<p>
+  <img src="https://img.shields.io/badge/GCP-0b1220?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="GCP" />
+  <img src="https://img.shields.io/badge/AWS-0b1220?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-0b1220?style=flat-square&logo=microsoftazure&logoColor=0078D4" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-0b1220?style=flat-square&logo=terraform&logoColor=7B42BC" alt="Terraform" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0b1220?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+</p>
+
+**Observability & platform**
+
+<p>
+  <img src="https://img.shields.io/badge/Prometheus-0b1220?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-0b1220?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-0b1220?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Stripe-0b1220?style=flat-square&logo=stripe&logoColor=635BFF" alt="Stripe" />
 </p>
 
 ---
